@@ -25,7 +25,7 @@ Initially designed and developed with React, then built with JavaScript, and CSS
 
 ## 🌐 Live Website
 
-[Visit Aroma & Arte]()
+[Visit Aroma & Arte](https://davi-sousa-queiroz.github.io/aroma-arte/)
 
 ---
 
